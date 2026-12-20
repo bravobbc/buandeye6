@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-20T07:22:15",
+  "last_updated": "2026-12-20T07:22:30",
   "html": {
     "https://web.archive.org/web/20250829110010if_/https://twitter.com/buandeye6/status/1961383369843118592": {
       "status": "done",
@@ -5400,10 +5400,11 @@
       "last_updated": "2026-11-08T08:16:49"
     },
     "https://pbs.twimg.com/profile_images/2130930983348350976/PdrzHLet_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261214160828_twitter_com_buandeye6_status_2132508028553588825.json"
-      ]
+      ],
+      "last_updated": "2026-12-20T07:22:30"
     }
   },
   "media": {
@@ -12722,7 +12723,7 @@
       "last_updated": "2026-12-20T07:19:38"
     },
     "20261214160828_twitter_com_buandeye6_status_2132508028553588825.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -12731,7 +12732,7 @@
           "https://pbs.twimg.com/profile_images/2130930983348350976/PdrzHLet_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-20T07:21:41"
+      "last_updated": "2026-12-20T07:22:30"
     },
     "20261215111307_twitter_com_buandeye6_status_2132796088663024057.json": {
       "status": "done",
