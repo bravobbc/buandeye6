@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "257243542",
+    "conversation_id": "2126285507713994944",
+    "created_at": "2026-11-27T12:49:54.000Z",
+    "display_text_range": [
+      9,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:49:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126297460859638130"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1618903705172201472",
+          "start": 0,
+          "username": "zxpf123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126297460859638130",
+    "in_reply_to_user_id": "257243542",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126296658644521385",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zxpf123 但是如果他们内部的薪酬体系很严格难以特批，也可能会走让伙伴公司来给你offer，然后他们走其他费用补偿伙伴公司，把你的酬劳想办法付了，但是你还没在他们那干，这么大费周章有点奇怪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "257243542",
+        "conversation_id": "2126285507713994944",
+        "created_at": "2026-11-27T12:49:54.000Z",
+        "display_text_range": [
+          9,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:49:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126297460859638130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1618903705172201472",
+              "start": 0,
+              "username": "zxpf123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126297460859638130",
+        "in_reply_to_user_id": "257243542",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126296658644521385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zxpf123 但是如果他们内部的薪酬体系很严格难以特批，也可能会走让伙伴公司来给你offer，然后他们走其他费用补偿伙伴公司，把你的酬劳想办法付了，但是你还没在他们那干，这么大费周章有点奇怪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "257243542",
+        "conversation_id": "2126285507713994944",
+        "created_at": "2026-11-27T12:46:42.000Z",
+        "display_text_range": [
+          9,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:46:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126296658644521385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1618903705172201472",
+              "start": 0,
+              "username": "zxpf123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126296658644521385",
+        "in_reply_to_user_id": "1618903705172201472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126285507713994944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zxpf123 emmm很奇怪，我们集团一般会走待遇的特批，而不是让b公司去和你签合同，你如果合同里能约定base地和办公场所这些，那也不用太担心"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-02-25T01:11:14.000Z",
+        "description": "南京",
+        "id": "257243542",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126297460859638130",
+        "name": "mdL",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/257243542/1756388972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1961063600442986496/UsOsyEqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 97,
+          "like_count": 3290,
+          "listed_count": 2,
+          "media_count": 64,
+          "tweet_count": 844
+        },
+        "url": "",
+        "username": "buandeye6",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-27T09:28:28.000Z",
+        "description": "sub｜唯一联系方式就是本号私信 ｜互关无门 唯一🚪 doi日常488 小@zxpf1234｜无电报推广自辨🪜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 37,
+                "username": "zxpf1234"
+              }
+            ]
+          }
+        },
+        "id": "1618903705172201472",
+        "is_identity_verified": false,
+        "location": "你心里❤️",
+        "most_recent_tweet_id": "2126291883307799002",
+        "name": "Kiki",
+        "pinned_tweet_id": "1959242075372966112",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1618903705172201472/1710174814",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1888570461824614400/ppWdZo4p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29203,
+          "following_count": 288,
+          "like_count": 4235,
+          "listed_count": 122,
+          "media_count": 912,
+          "tweet_count": 9794
+        },
+        "url": "",
+        "username": "zxpf123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

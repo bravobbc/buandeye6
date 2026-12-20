@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "257243542",
+    "conversation_id": "2122954353900433720",
+    "created_at": "2026-11-18T07:34:19.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T08:34:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122956553649340610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1857746631728439296",
+          "start": 0,
+          "username": "xiaoyie778"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122956553649340610",
+    "in_reply_to_user_id": "1857746631728439296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122954353900433720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyie778 感觉自己像陀螺一样在转"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "257243542",
+        "conversation_id": "2122954353900433720",
+        "created_at": "2026-11-18T07:34:19.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:34:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122956553649340610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1857746631728439296",
+              "start": 0,
+              "username": "xiaoyie778"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122956553649340610",
+        "in_reply_to_user_id": "1857746631728439296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122954353900433720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyie778 感觉自己像陀螺一样在转"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1857746631728439296",
+        "conversation_id": "2122954353900433720",
+        "created_at": "2026-11-18T07:25:35.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:25:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122954353900433720"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122954353900433720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每天上班的怨气足以杀死两头大象。\n上班前：\n拜托给我一份工作吧，我愿意以略低一些的酬劳换取我来贵司学习的机会！\n上班后：\n干不了，要么你开了我吧。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2011-02-25T01:11:14.000Z",
+        "description": "南京",
+        "id": "257243542",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122956553649340610",
+        "name": "mdL",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/257243542/1756388972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1961063600442986496/UsOsyEqe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 95,
+          "like_count": 3276,
+          "listed_count": 2,
+          "media_count": 64,
+          "tweet_count": 837
+        },
+        "url": "",
+        "username": "buandeye6",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-16T11:24:56.000Z",
+        "description": "不约p，可以约饭。\n喜欢年上，无论男女。\n无特殊原因不加任何其他联系方式谢谢。",
+        "id": "1857746631728439296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122954353900433720",
+        "name": "yie",
+        "pinned_tweet_id": "1984013695337558072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1857746631728439296/1731756550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1857747688118509568/-9GX_rV2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 56,
+          "like_count": 45,
+          "listed_count": 1,
+          "media_count": 173,
+          "tweet_count": 429
+        },
+        "url": "",
+        "username": "xiaoyie778",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
